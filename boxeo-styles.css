@@ -1,0 +1,870 @@
+/* ============================================
+   RESET Y VARIABLES CSS3
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --color-primario: #1a1a1a;
+    --color-secundario: #d4af37;
+    --color-acento: #c41e3a;
+    --color-fondo: #f5f5f5;
+    --color-blanco: #ffffff;
+    --color-gris-claro: #e8e8e8;
+    --color-gris-oscuro: #555555;
+    --sombra-ligera: 0 4px 8px rgba(0, 0, 0, 0.1);
+    --sombra-media: 0 8px 16px rgba(0, 0, 0, 0.15);
+    --sombra-fuerte: 0 12px 24px rgba(0, 0, 0, 0.2);
+    --transicion: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--color-primario);
+    background-color: var(--color-fondo);
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* ============================================
+   CONTAINER
+   ============================================ */
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ============================================
+   HEADER
+   ============================================ */
+
+.header-principal {
+    background: linear-gradient(135deg, var(--color-primario) 0%, #2d2d2d 100%);
+    color: var(--color-blanco);
+    padding: 80px 20px;
+    text-align: center;
+    box-shadow: var(--sombra-fuerte);
+    position: relative;
+    overflow: hidden;
+}
+
+.header-principal::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"%3E%3Ctext x="50" y="50" text-anchor="middle" font-size="80" fill="rgba(255,255,255,0.05)"%3E🥊%3C/text%3E%3C/svg%3E');
+    background-size: 400px;
+    opacity: 0.1;
+    pointer-events: none;
+}
+
+.header-principal > .container {
+    position: relative;
+    z-index: 1;
+}
+
+.header-principal h1 {
+    font-size: 3.5rem;
+    font-weight: 900;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+    letter-spacing: 2px;
+}
+
+.header-principal p {
+    font-size: 1.3rem;
+    opacity: 0.95;
+    letter-spacing: 0.5px;
+    font-weight: 300;
+}
+
+/* ============================================
+   NAVEGACIÓN
+   ============================================ */
+
+.navegacion {
+    background-color: var(--color-acento);
+    box-shadow: var(--sombra-media);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navegacion ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 0;
+}
+
+.navegacion li {
+    flex: 1;
+}
+
+.navegacion a {
+    display: block;
+    color: var(--color-blanco);
+    text-decoration: none;
+    padding: 18px 20px;
+    text-align: center;
+    font-weight: 600;
+    transition: var(--transicion);
+    border-bottom: 3px solid transparent;
+}
+
+.navegacion a:hover {
+    background-color: var(--color-secundario);
+    color: var(--color-primario);
+    border-bottom-color: var(--color-primario);
+}
+
+/* ============================================
+   CONTENIDO PRINCIPAL
+   ============================================ */
+
+.contenido-principal {
+    padding: 60px 20px;
+}
+
+/* ============================================
+   INTRODUCCIÓN
+   ============================================ */
+
+.introduccion {
+    background-color: var(--color-blanco);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: var(--sombra-media);
+    margin-bottom: 60px;
+    border-left: 6px solid var(--color-acento);
+}
+
+.introduccion h2 {
+    color: var(--color-primario);
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.introduccion p {
+    font-size: 1.1rem;
+    color: var(--color-gris-oscuro);
+    line-height: 1.8;
+}
+
+/* ============================================
+   SECCIÓN TIPOS DE GUANTES
+   ============================================ */
+
+.seccion-tipos {
+    margin-bottom: 60px;
+}
+
+.seccion-tipos h2 {
+    font-size: 2.5rem;
+    color: var(--color-primario);
+    margin-bottom: 50px;
+    text-align: center;
+    position: relative;
+    padding-bottom: 20px;
+    font-weight: 900;
+}
+
+.seccion-tipos h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--color-acento), var(--color-secundario));
+    border-radius: 2px;
+}
+
+.tipo-guante {
+    background-color: var(--color-blanco);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--sombra-ligera);
+    margin-bottom: 35px;
+    transition: var(--transicion);
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: auto auto;
+}
+
+.tipo-guante:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--sombra-fuerte);
+}
+
+.header-tipo {
+    grid-column: 1 / -1;
+    background: linear-gradient(135deg, var(--color-acento) 0%, #a01530 100%);
+    color: var(--color-blanco);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-tipo h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.etiqueta {
+    background-color: var(--color-secundario);
+    color: var(--color-primario);
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+.figura-guante {
+    grid-column: 1;
+    grid-row: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+    background-color: var(--color-gris-claro);
+    border-right: 2px solid var(--color-gris-claro);
+}
+
+.figura-guante img {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 15px;
+}
+
+.figura-guante figcaption {
+    font-size: 0.9rem;
+    color: var(--color-gris-oscuro);
+    font-weight: 600;
+    text-align: center;
+}
+
+.contenido-tipo {
+    grid-column: 2;
+    grid-row: 2;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.contenido-tipo p {
+    margin-bottom: 20px;
+    line-height: 1.8;
+    color: var(--color-gris-oscuro);
+}
+
+.caracteristicas {
+    list-style: none;
+}
+
+.caracteristicas li {
+    padding: 10px 0;
+    padding-left: 30px;
+    position: relative;
+    color: var(--color-gris-oscuro);
+    font-weight: 500;
+}
+
+.caracteristicas li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--color-acento);
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* ============================================
+   SECCIÓN MARCAS
+   ============================================ */
+
+.seccion-marcas {
+    margin-bottom: 60px;
+}
+
+.seccion-marcas h2 {
+    font-size: 2.5rem;
+    color: var(--color-primario);
+    margin-bottom: 50px;
+    text-align: center;
+    position: relative;
+    padding-bottom: 20px;
+    font-weight: 900;
+}
+
+.seccion-marcas h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--color-acento), var(--color-secundario));
+    border-radius: 2px;
+}
+
+.marcas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.marca-card {
+    background-color: var(--color-blanco);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: var(--sombra-ligera);
+    transition: var(--transicion);
+    border-top: 4px solid var(--color-acento);
+}
+
+.marca-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--sombra-fuerte);
+}
+
+.marca-card h3 {
+    font-size: 1.5rem;
+    color: var(--color-primario);
+    margin-bottom: 10px;
+    font-weight: 800;
+}
+
+.marca-card .origen {
+    font-size: 1rem;
+    color: var(--color-acento);
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.marca-card p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+    color: var(--color-gris-oscuro);
+}
+
+.marca-card .famosos {
+    background-color: var(--color-gris-claro);
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-size: 0.95rem;
+}
+
+.marca-card .famosos strong {
+    color: var(--color-acento);
+}
+
+/* ============================================
+   SECCIÓN BOXEADORES
+   ============================================ */
+
+.seccion-leyendas {
+    margin-bottom: 60px;
+}
+
+.seccion-leyendas h2 {
+    font-size: 2.5rem;
+    color: var(--color-primario);
+    margin-bottom: 50px;
+    text-align: center;
+    position: relative;
+    padding-bottom: 20px;
+    font-weight: 900;
+}
+
+.seccion-leyendas h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--color-acento), var(--color-secundario));
+    border-radius: 2px;
+}
+
+.boxeador {
+    background-color: var(--color-blanco);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--sombra-ligera);
+    margin-bottom: 30px;
+    transition: var(--transicion);
+}
+
+.boxeador:hover {
+    box-shadow: var(--sombra-fuerte);
+    transform: translateY(-5px);
+}
+
+.header-boxeador {
+    background: linear-gradient(135deg, var(--color-primario) 0%, #2d2d2d 100%);
+    color: var(--color-blanco);
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-boxeador h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.epoca {
+    background-color: var(--color-acento);
+    color: var(--color-blanco);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.contenido-boxeador {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 30px;
+}
+
+.caracteristica-boxeador {
+    background-color: var(--color-gris-claro);
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid var(--color-acento);
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+.caracteristica-boxeador strong {
+    color: var(--color-acento);
+    display: block;
+    margin-top: 10px;
+}
+
+.caracteristica-boxeador strong:first-child {
+    margin-top: 0;
+}
+
+.marca {
+    background-color: var(--color-secundario);
+    color: var(--color-primario);
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: 700;
+}
+
+.info-boxeador p {
+    margin-bottom: 15px;
+    line-height: 1.8;
+    color: var(--color-gris-oscuro);
+}
+
+.info-boxeador h4 {
+    font-size: 1.2rem;
+    color: var(--color-acento);
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.marcas-info {
+    list-style: none;
+}
+
+.marcas-info li {
+    padding: 8px 0;
+    color: var(--color-gris-oscuro);
+    padding-left: 20px;
+    position: relative;
+}
+
+.marcas-info li::before {
+    content: '◆';
+    position: absolute;
+    left: 0;
+    color: var(--color-acento);
+    font-size: 0.8rem;
+}
+
+/* ============================================
+   SECCIÓN HISTÓRICA
+   ============================================ */
+
+.seccion-historico {
+    margin-bottom: 60px;
+}
+
+.seccion-historico h2 {
+    font-size: 2.5rem;
+    color: var(--color-primario);
+    margin-bottom: 50px;
+    text-align: center;
+    position: relative;
+    padding-bottom: 20px;
+    font-weight: 900;
+}
+
+.seccion-historico h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--color-acento), var(--color-secundario));
+    border-radius: 2px;
+}
+
+.evento-historico {
+    background: linear-gradient(135deg, var(--color-blanco) 0%, #fafafa 100%);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--sombra-media);
+    border-left: 6px solid var(--color-acento);
+}
+
+.evento-historico > header {
+    background: linear-gradient(135deg, var(--color-acento) 0%, #a01530 100%);
+    color: var(--color-blanco);
+    padding: 30px;
+}
+
+.evento-historico h3 {
+    font-size: 2rem;
+    margin: 0;
+    font-weight: 700;
+}
+
+.contenido-evento {
+    padding: 40px;
+}
+
+.contenido-evento > p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: var(--color-gris-oscuro);
+    line-height: 1.8;
+}
+
+.detalles-evento {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.detalle {
+    background-color: var(--color-blanco);
+    padding: 25px;
+    border-radius: 8px;
+    border-top: 4px solid var(--color-acento);
+    box-shadow: var(--sombra-ligera);
+}
+
+.detalle h4 {
+    color: var(--color-acento);
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.detalle ul {
+    list-style: none;
+}
+
+.detalle li {
+    padding: 8px 0;
+    color: var(--color-gris-oscuro);
+    border-bottom: 1px solid var(--color-gris-claro);
+}
+
+.detalle li:last-child {
+    border-bottom: none;
+}
+
+.resultado-evento {
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 4px solid var(--color-secundario);
+}
+
+.resultado-evento h4 {
+    color: var(--color-secundario);
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.resultado-evento p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.resultado-evento strong {
+    color: var(--color-secundario);
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+
+.pie-pagina {
+    background: linear-gradient(135deg, var(--color-primario) 0%, #2d2d2d 100%);
+    color: var(--color-blanco);
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 60px;
+    box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.pie-pagina p {
+    margin: 8px 0;
+    font-weight: 500;
+}
+
+.pie-pagina p:first-child {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.pie-pagina p:last-child {
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+    .header-principal h1 {
+        font-size: 2.2rem;
+    }
+
+    .header-principal p {
+        font-size: 1rem;
+    }
+
+    .navegacion ul {
+        flex-wrap: wrap;
+    }
+
+    .navegacion a {
+        padding: 15px 10px;
+        font-size: 0.95rem;
+    }
+
+    .seccion-tipos h2,
+    .seccion-marcas h2,
+    .seccion-leyendas h2,
+    .seccion-historico h2 {
+        font-size: 1.8rem;
+    }
+
+    .tipo-guante {
+        grid-template-columns: 1fr;
+    }
+
+    .figura-guante {
+        grid-column: 1;
+        border-right: none;
+        border-bottom: 2px solid var(--color-gris-claro);
+    }
+
+    .contenido-tipo {
+        grid-column: 1;
+    }
+
+    .marcas-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contenido-boxeador {
+        grid-template-columns: 1fr;
+    }
+
+    .caracteristica-boxeador {
+        order: 2;
+    }
+
+    .info-boxeador {
+        order: 1;
+    }
+
+    .detalles-evento {
+        grid-template-columns: 1fr;
+    }
+
+    .evento-historico > header {
+        padding: 20px;
+    }
+
+    .evento-historico h3 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-principal {
+        padding: 50px 15px;
+    }
+
+    .header-principal h1 {
+        font-size: 1.6rem;
+        margin-bottom: 10px;
+    }
+
+    .header-principal p {
+        font-size: 0.95rem;
+    }
+
+    .navegacion ul {
+        flex-direction: column;
+    }
+
+    .navegacion li {
+        flex: auto;
+    }
+
+    .navegacion a {
+        padding: 12px 15px;
+        font-size: 0.9rem;
+    }
+
+    .seccion-tipos h2,
+    .seccion-marcas h2,
+    .seccion-leyendas h2,
+    .seccion-historico h2 {
+        font-size: 1.4rem;
+        margin-bottom: 30px;
+    }
+
+    .introduccion,
+    .contenido-evento {
+        padding: 20px;
+    }
+
+    .header-tipo {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .figura-guante img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .header-boxeador {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .marcas-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .detalle {
+        padding: 20px;
+    }
+
+    .resultado-evento {
+        padding: 20px;
+    }
+}
+
+/* ============================================
+   ANIMACIONES
+   ============================================ */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.tipo-guante,
+.marca-card,
+.boxeador,
+.evento-historico {
+    animation: fadeInUp 0.6s ease-out both;
+}
+
+.tipo-guante:nth-child(1) { animation-delay: 0.1s; }
+.tipo-guante:nth-child(2) { animation-delay: 0.2s; }
+.tipo-guante:nth-child(3) { animation-delay: 0.3s; }
+.tipo-guante:nth-child(4) { animation-delay: 0.4s; }
+
+.marca-card:nth-child(1) { animation-delay: 0.1s; }
+.marca-card:nth-child(2) { animation-delay: 0.2s; }
+.marca-card:nth-child(3) { animation-delay: 0.3s; }
+.marca-card:nth-child(4) { animation-delay: 0.4s; }
+
+.boxeador:nth-child(1) { animation-delay: 0.1s; }
+.boxeador:nth-child(2) { animation-delay: 0.2s; }
+.boxeador:nth-child(3) { animation-delay: 0.3s; }
+.boxeador:nth-child(4) { animation-delay: 0.4s; }
+.boxeador:nth-child(5) { animation-delay: 0.5s; }
+.boxeador:nth-child(6) { animation-delay: 0.6s; }
+.boxeador:nth-child(7) { animation-delay: 0.1s; }
+.boxeador:nth-child(8) { animation-delay: 0.2s; }
+.boxeador:nth-child(9) { animation-delay: 0.3s; }
+.boxeador:nth-child(10) { animation-delay: 0.4s; }
+.boxeador:nth-child(11) { animation-delay: 0.5s; }
+.boxeador:nth-child(12) { animation-delay: 0.6s; }
+.boxeador:nth-child(13) { animation-delay: 0.1s; }
+.boxeador:nth-child(14) { animation-delay: 0.2s; }
+.boxeador:nth-child(15) { animation-delay: 0.3s; }
+
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: var(--sombra-ligera);
+    }
+    50% {
+        box-shadow: var(--sombra-fuerte);
+    }
+}
+
+.header-principal {
+    animation: pulse 3s ease-in-out infinite;
+}
